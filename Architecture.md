@@ -21,7 +21,8 @@ You should then have the database set for use. If everything worked, you should 
 
 
 * Reverse Proxy: 
-This is your user and admin entry point to the app, and your developer's remote entry point into Elasticsearch. 
+This is your user and admin entry point to the app, and your developer's remote entry point into Elasticsearch.
+[[Read a sample config|caddyfile]] 
 1. listen on `0.0.0.0:80`, `www.<yourdomain>.x`, `yourdomain.x` etc...
 2. forward `/api` to `localhost:3000`
 3. forward `/protected` to `localhost:3000`. Use basic auth (this is administrator stuff)
