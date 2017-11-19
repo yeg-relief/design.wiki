@@ -1,4 +1,5 @@
-Welcome to the YouCanBenefit design wiki!
+Welcome to the YouCanBenefit design wiki! Here you can find documentation and technical content.
+It is recomended to read the following. 
 
 * [[Developer-"quickish"-start|Developer-quickish-start]]
 * [[Overall Architecture|Architecture]]
