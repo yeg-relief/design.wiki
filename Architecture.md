@@ -25,7 +25,7 @@ This is your user and admin entry point to the app, and your developer's remote 
 1. listen on `0.0.0.0:80`, `www.<yourdomain>.x`, `yourdomain.x` etc...
 2. forward `/api` to `localhost:3000`
 3. forward `/protected` to `localhost:3000`. Use basic auth (this is administrator stuff)
-4. set the `build folder` e.g. `./build` to root. The build folder is the compiled `screenerClient`.
+4. serve the `build folder` statically e.g. `./build` to root for static files. The build folder is the compiled `screenerClient`. [http.root](https://caddyserver.com/docs/root)
 5. forward `/elastic` to `localhost:9200`. Strip the `/elastic` part of the path when forwarding, eg "without /elastic". Set basic auth. (optional)
 
 ***
