@@ -1,6 +1,6 @@
 Welcome to the YouCanBenefit design wiki!
 
-* [[Developer-quickish-start|Developer-quickish-start]]
+* [[Developer-"quickish"-start|Developer-quickish-start]]
 * [[Overall Architecture|Architecture]]
 * [[Client Application|Client-Side-Application]]
 * [[Server Application|Server-Side-Application]]
