@@ -21,4 +21,9 @@ this is the `query id` and the `program id` the query is associated with.
 * [GET `http://localhost:9200/master_screener/queries/_mapping?pretty=true`](http://localhost:9200/master_screener/queries/_mapping?pretty=true) will return the query mappings.
 
 # user_facing
-*
+* these are the programs that the user is searching for. 
+* this is the `user_facing` information. The `application_facing` information is the collection of queries.
+* the [program_cache](https://github.com/yeg-relief/api-server/blob/master/app/cache/program-cache.ts) holds these in an `in-memory cache` in the server.
+* they are constructed in the [program edit section in the admin client](http:4200/admin/programs/edit/new)
+* [GET `http://localhost:9200/programs/user_facing/_search?pretty=true`](http://localhost:9200/programs/user_facing/_search?pretty=true) will return you `25` user_facing.
+* [GET `http://localhost:9200/programs/user_facing/_mapping?pretty=true`](http://localhost:9200/programs/user_facing/_mapping?pretty=true) will return the user_facing mappings.
