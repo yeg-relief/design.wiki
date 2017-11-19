@@ -11,6 +11,7 @@
 You should then have the database set for use. If everything worked, you should have `1 test question`, with `1 test program` and answering that test question `true` should give you `1 result`.
 6. start the `api-server`. `hohup npm run start`
 7. ensure `elasticsearch` is working.
-8. make sure `caddyserver` is serving local files from the website build.
-9. make sure `caddyserver` is listening to an external IP.
-10. success ??
+8. read a [[sample config|caddyfile]]
+9. make sure `caddyserver` is serving local files from the website build.
+10. make sure `caddyserver` is listening to an external IP.
+11. success ??
