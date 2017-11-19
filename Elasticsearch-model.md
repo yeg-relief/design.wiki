@@ -1,4 +1,6 @@
 # elasticsearch
+* [installation tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04)
+
 
 ![elasticsearch model](https://github.com/yeg-relief/design/blob/master/pictures/Elasticsearch-model.png?raw=true)
 
