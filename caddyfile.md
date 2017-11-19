@@ -26,43 +26,6 @@ localhost:<port> {
   basicauth /elastic <elasticsearch_username> <elasticsearch_password>
 
   rewrite /home to /index.html
-
-  
-  # the following is likely a poor attempt at doing a "deep link" into the application
-  # without rewrite the request is for a non-existent resource due to client side rendering
-  # I'm sharing my deepest secrets. Don't judge me.
-  rewrite /browse-programs {
-    r  (\w+)
-    to /index.html?path=browse-programs&subPath={1}
-  }
-
-  rewrite /about {
-    to /index.html?path=about
-  }
-
-  rewrite /master-screener/questions {
-    to /index.html?path=master-screener&subPath=questions
-  }
-
-  rewrite /master-screener/results/details {
-    r  (\w+)
-    to /index.html?path=master-screener&subPath=results&detail={1}
-  }
-
-  rewrite /master-screener/results {
-    to /index.html?path=master-screener&subPath=results
-  }
-
-  rewrite /quick-links {
-    to /index.html?path=quick-links
-  }
-
-  rewrite /admin {
-    to /index.html?path=admin
-  }
-
-  errors {
-    404 /index.html
-  }
+  ...
 }
 ```
