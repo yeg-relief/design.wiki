@@ -1,18 +1,12 @@
-1. [Download and install `java 8`](https://medium.com/coderscorner/installing-oracle-java-8-in-ubuntu-16-10-845507b13343)
-2. [Set up elasticsearch](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04)
-3. [install node (I use nvm) pick 8.x](https://github.com/creationix/nvm)
-4. upload [api-server](https://github.com/yeg-relief/api-server) and a compiled [screenerClient](https://github.com/yeg-relief/screenerClient). You will serve the compiled client application (`build folder`) as a static folder with `caddyserver`.
-5. Set up a reverse proxy (I use [caddyserver](https://caddyserver.com/)).
-    * notice the paths in the diagram
-    * read a [[sample config|caddyfile]]
-    * ![ycb-arch](https://github.com/yeg-relief/design/blob/master/pictures/YCB-Arch.png?raw=true)
-    * good luck fellow traveller!
-
-6. execute the [seed program](https://github.com/yeg-relief/utils/tree/master/seed) on your database. 
-You should then have the database set for use. If everything worked, you should have `1 test question`, with `1 test program` and answering that test question `true` should give you `1 result`.
-7. start the `api-server`. `hohup npm run start`
-8. ensure `elasticsearch` is working.
-9. read a [[sample config|caddyfile]]
-10. make sure `caddyserver` is serving local files from the website build.
-11. make sure `caddyserver` is listening to an external IP.
-12. success ??
+1. [install Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+2. [install Docker-Compose](https://docs.docker.com/compose/install/)
+2. `git clone https://github.com/yeg-relief/deploy.git`
+3. `cd deploy`
+4. make `.env` file
+    * consult `.env.sample` for guidance
+5. `souce .env`
+6. `docker-compose up --build -d`
+7. login to `/admin/data` section of application via web interface.
+8. click `initialize` button -- this will scaffold the `schema`s for `elasticsearch` indices. 
+9 (optional). If you have a datafile you can upload it in the `upload` section of `admin/data`
+    * note: data is not validated in anyway. 🤞 
