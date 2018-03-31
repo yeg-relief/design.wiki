@@ -1,7 +1,7 @@
 Welcome to the YouCanBenefit design wiki! Here you can find documentation and technical content.
 It is recomended to read the following. 
 
-* [[Deployment-"quickish"-start|Deployment-quick-start]]
+* [[Deployment-quick-start|Deployment-quick-start]]
 * [[Overall Architecture|Architecture]]
 * [[Sample reverse proxy config|caddyfile]]
 * [[Elasticsearch-model|Elasticsearch-model]]
