@@ -1,10 +1,12 @@
-Welcome to the YouCanBenefit design wiki! Here you can find documentation and technical content.
-It is recomended to read the following. 
+Welcome to the YouCanBenefit site wiki! The target audience for this wiki are YCB administrators.
 
-* [[Deployment-quick-start|Deployment-quick-start]]
-* [[Overall Architecture|Architecture]]
-* [[Sample reverse proxy config|caddyfile]]
-* [[Elasticsearch-model|Elasticsearch-model]]
-* [[Application-data-model|Application-data-model]]
-* [[Client Application|Client-Side-Application]]
-* [[Server Application|Server-Side-Application]]
+# Getting Started
+For these wiki pages, we will assume you've created your YCB site, but have no **programs**, no **keys** and no screener **questions** set up. If you don't know what these are, don't worry! Following along will teach you about them.
+
+## Programs
+
+## Questions
+
+## Keys
+
+<a href="https://github.com/yeg-relief/design/wiki/Developer-Documentation">Looking to contribute? Read our developer documentation.</a>
