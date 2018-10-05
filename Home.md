@@ -12,4 +12,7 @@ In order for YCB to identify who qualifies for what, we need to create **questio
 ## Keys
 YCB uses fancy technology to filter all the different **programs** and the **questions** that qualify applicants for those **programs**. **Keys** are how we make this happen. Learn more on the [keys page](https://github.com/yeg-relief/design/wiki/Keys).
 
+## Queries
+Each **program** is filtered based on **queries**. For example, you may qualify for a **program** if you satisfy the low income query and also the has children query. Learn more at the query page.
+
 <a href="https://github.com/yeg-relief/design/wiki/Developer-Documentation">Looking to contribute? Read our developer documentation.</a>
