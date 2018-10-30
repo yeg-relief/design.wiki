@@ -11,7 +11,7 @@ Once you have done this, click on "Screener" to get started.
 
 Click the + button
 
-<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_fields.PNG?raw=true" width=300/>
+<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_fields.PNG?raw=true" width=500/>
 
 Fill in the appropriate fields. The orange drop down will be the list of your keys and of which the answer will be stored. If you would like a multi-question, check "Exapandable" and similarly add new questions.
 
