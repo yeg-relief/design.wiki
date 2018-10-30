@@ -16,6 +16,17 @@ Click the + button
 <img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_fields.PNG?raw=true" width=800/>
 
 Fill in the appropriate fields. The orange drop down will be the list of your keys and of which the answer will be stored. If you would like a multi-question, check "Exapandable" and similarly add new questions.
+For input type:
+- **multiselect**:     
+'question text' will be the question to the answer 'key'
+- **select**:     
+This is a multiple choice answer. Add an option value by typing in a possible answer, then click add. You can add multiple answers.
+- **toggle**:     
+This will be for true/false answers.
+- **type**:     
+This answer will correspond to the key variable type. i.e for an example key "age : integer" the answer field will be an integer type.
+
+
 
 <img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_list.PNG?raw=true" width=300/>
 
