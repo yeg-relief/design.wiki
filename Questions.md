@@ -1,3 +1,5 @@
+This guide will teach YCB users how to create new screener questions and how they should choose a key.
+
 Users are asked **questions**. Based on these questions, users will qualify for **programs** based on their answers.
 
 ## Example
@@ -15,4 +17,7 @@ Click the + button
 
 Fill in the appropriate fields. The orange drop down will be the list of your keys and of which the answer will be stored. If you would like a multi-question, check "Exapandable" and similarly add new questions.
 
-This guide will teach YCB users how to create new screener questions and how they should choose a key.
+<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_list.PNG?raw=true" width=500/>
+
+To change the order of your questions, simply click and drag.
+
