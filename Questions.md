@@ -17,7 +17,7 @@ Click the + button
 
 Fill in the appropriate fields. The orange drop down will be the list of your keys and of which the answer will be stored. If you would like a multi-question, check "Exapandable" and similarly add new questions.
 
-<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_list.PNG?raw=true" width=500/>
+<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_list.PNG?raw=true" width=300/>
 
 To change the order of your questions, simply click and drag.
 
